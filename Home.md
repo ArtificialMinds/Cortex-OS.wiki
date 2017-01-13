@@ -6,6 +6,6 @@ Contents
 ========
 
 + [[Building the OS]]
-+ [[Example device: smart switch]]
++ [[Example device - smart switch]]
 + [[Building your own devices]]
 + [[Transmitting via Neuron]]
